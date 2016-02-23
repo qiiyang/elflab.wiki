@@ -7,4 +7,4 @@
 
 Start with _examples_ folder for demonstrations / examples.
 
-![He-3 Demo](https://github.com/qiiyang/elflab/blob/master/dexamples/001He3Demo.png)
+![He-3 Demo](https://github.com/qiiyang/elflab/blob/master/examples/001He3Demo.png)
